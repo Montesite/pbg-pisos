@@ -567,7 +567,7 @@
     #mercados { background: var(--preto); }
     .mercados-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 20px;
     }
     .merc-card {
@@ -1036,11 +1036,21 @@
       #mvv, #mercados { background-attachment: scroll; }
     }
 
+    /* ── 1100px – 4 cols → 2 cols ── */
+    @media (max-width: 1100px) {
+      .mercados-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
     /* ── 900px – tablet médio ── */
     @media (max-width: 900px) {
-      .mercados-grid { grid-template-columns: 1fr; gap: 14px; }
+      .mercados-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
       .merc-card { aspect-ratio: 16/9; }
       .mvv-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* ── 540px – mobile ── */
+    @media (max-width: 540px) {
+      .mercados-grid { grid-template-columns: 1fr; }
     }
 
     /* ── 768px – tablet portrait ── */
@@ -1364,21 +1374,7 @@
     <div class="mercados-grid">
 
       <div class="merc-card reveal">
-        <img class="merc-img" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" alt="Academias e fitness — pisos de borracha PBG">
-        <div class="merc-overlay"></div>
-        <div class="merc-body">
-          <span class="merc-label">Fitness e esportivo</span>
-          <h3>Academias e alta performance</h3>
-          <ul class="merc-usos">
-            <li>Academias de musculação</li>
-            <li>Boxes de crossfit</li>
-            <li>Studios de pilates e funcional</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="merc-card reveal">
-        <img class="merc-img" src="images/foto-3.jpg" alt="Playgrounds e espaços kids — pisos coloridos PBG">
+        <img class="merc-img" src="images/playground.jpg" alt="Playgrounds e espaços kids — pisos coloridos PBG">
         <div class="merc-overlay"></div>
         <div class="merc-body">
           <span class="merc-label">Lazer e educação</span>
@@ -1392,15 +1388,43 @@
       </div>
 
       <div class="merc-card reveal">
-        <img class="merc-img" src="images/foto-4.jpg" alt="Garagem e indústria com piso de borracha PBG">
+        <img class="merc-img" src="images/industria.jpg" alt="Indústrias e garagens com piso de borracha PBG">
         <div class="merc-overlay"></div>
         <div class="merc-body">
           <span class="merc-label">Industrial e comercial</span>
           <h3>Indústrias e garagens</h3>
           <ul class="merc-usos">
             <li>Indústrias e galpões</li>
-            <li>Haras e setor agropecuário</li>
-            <li>Oficinas, garagens e trailers</li>
+            <li>Oficinas e garagens</li>
+            <li>Áreas de alto tráfego</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="merc-card reveal">
+        <img class="merc-img" src="images/academia.jpg" alt="Academia e alta performance — pisos de borracha PBG">
+        <div class="merc-overlay"></div>
+        <div class="merc-body">
+          <span class="merc-label">Fitness e esportivo</span>
+          <h3>Academia e alta performance</h3>
+          <ul class="merc-usos">
+            <li>Academias de musculação</li>
+            <li>Boxes de crossfit</li>
+            <li>Studios de pilates e funcional</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="merc-card reveal">
+        <img class="merc-img" src="images/confinamento.jpg" alt="Confinamentos bovinos — piso de borracha PBG para bem-estar animal">
+        <div class="merc-overlay"></div>
+        <div class="merc-body">
+          <span class="merc-label">Agropecuário</span>
+          <h3>Confinamentos bovinos</h3>
+          <ul class="merc-usos">
+            <li>Redução de lesões nos cascos</li>
+            <li>Prevenção de escorregões</li>
+            <li>Bem-estar e produtividade animal</li>
           </ul>
         </div>
       </div>
